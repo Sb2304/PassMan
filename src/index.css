@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+.mycontainer{
+    @apply md:container md:mx-auto md:py-2 md:w-2/3;
+}
+
+.Toastify__toast {
+  border-radius: 50px !important; /* A large value to create the pill shape */
+  padding: 0 20px !important;    /* Adds horizontal padding so text isn't at the edges */
+  overflow: clip !important;  /* Ensures content doesn't overflow the rounded corners */
+}
+.Toastify__toast-theme--dark {
+  background-color: #5a189a !important;
+}
